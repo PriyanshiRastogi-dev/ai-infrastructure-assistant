@@ -1,2 +1,2 @@
 # ai-infrastructure-assistant
-AI-powered infrastructure assistant using LLMs, Model Context Protocol (MCP), and intelligent agents to monitor and analyze infrastructure operations. 
+AI-powered operations assistant built using LLMs, MCP, and intelligent agents for infrastructure monitoring, operational analysis, and automated troubleshooting using simulated environments.
